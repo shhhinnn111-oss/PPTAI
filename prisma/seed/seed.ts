@@ -1333,6 +1333,38 @@ export const themes = {
     `,
     },
   },
+
+  ndu: {
+    name: "NDU — National Defence University",
+    description: "Green, gold & khaki — NDU academic theme",
+    mode: "light",
+    colors: {
+      primary: "#01411C",
+      secondary: "#2D2A26",
+      accent: "#C9A227",
+      background: "#FAF7EF",
+      text: "#2D2A26",
+      heading: "#01411C",
+      smartLayout: "#01411C",
+      cardBackground: "#FFFFFF",
+    },
+    fonts: { heading: "Georgia", body: "Georgia" },
+    borderRadius: "0.35rem",
+    transitions: { default: "all 0.25s ease-in-out" },
+    shadows: {
+      card: "0 2px 6px rgba(1,65,28,0.12)",
+      button: "0 2px 4px rgba(201,162,39,0.35)",
+    },
+    background: {
+      type: "radial",
+      override: `
+      radial-gradient(circle at 10% 10%, #C9A22722 0%, transparent 35%),
+      radial-gradient(circle at 90% 15%, #01411C18 0%, transparent 40%),
+      radial-gradient(circle at 50% 90%, #C3B09118 0%, transparent 50%),
+      #FAF7EF
+    `,
+    },
+  },
 };
 
 async function main() {
